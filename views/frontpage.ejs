@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>ChatGpt</h1>
+    <h2>Recents</h2>
+
+    <%for(let i=0; i <data.length; i++){ %>
+        <a href="/chatgpt/<%=data[i]._id%>"><h3><%=data[i].question%></h3></a>
+        <% } %>
+        <div class="answer-div">
+
+        </div>
+</body>
+</html>
